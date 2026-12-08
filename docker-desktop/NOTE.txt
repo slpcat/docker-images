@@ -39,9 +39,14 @@ https://github.com/sickcodes/Docker-OSX
 android
 https://github.com/budtmo/docker-android
 https://github.com/appium/appium-docker-android
+https://github.com/HQarroum/docker-android
+https://github.com/remote-android/redroid-doc
 
 iOS
 https://github.com/ljjbluesky/Docker-eyeOS
+https://github.com/Lakr233/vphone-cli
+https://github.com/x86sim/x86sim
+https://github.com/consultantstanleymn/nomac-ios-sim
 
 Docker-eyeOS:在Docker容器中运行iPhone（xnu-arm64）！ 支持KVM + iOS内核调试（
 
