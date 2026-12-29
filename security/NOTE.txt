@@ -32,3 +32,5 @@ udica
 
 StepCA
 
+Galah：LLM 驱动的 Web 蜜罐
+https://github.com/0x4D31/galah
